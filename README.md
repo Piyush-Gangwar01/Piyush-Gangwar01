@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **Spring Boot Microsevices**
 
-- 💬 Ask me about **Java , OOPS, OS, DSA**
+-  **Java , OOPS, OS, DSA**
 
 - 📫 How to reach me **piyushgangwar7668@gmail.com**
 
